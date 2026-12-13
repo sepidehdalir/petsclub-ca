@@ -29,8 +29,8 @@ describe("October 28 evidence-led expansion", () => {
     expect(findArticle(expansion[1])?.publishedAt).toBe("2026-10-25");
     expect(findArticle(expansion[2])?.publishedAt).toBe("2026-09-06");
   });
-  it("retains exactly the seven unrelated clinical holds", () => {
-    expect(articles.filter(a => a.status === "in-review").map(a => a.slug).sort()).toEqual(["arthritis-and-mobility-in-dogs-and-cats", "cat-urinary-blockage-flutd", "end-of-life-care-for-pets", "kitten-vaccination-schedule-in-canada", "litter-box-problems-in-cats", "senior-dogs-and-cats", "separation-anxiety-in-dogs"]);
+  it("retains exactly the seven unrelated clinical holds and the raincoat buying-guide hold", () => {
+    expect(articles.filter(a => a.status === "in-review").map(a => a.slug).sort()).toEqual(["arthritis-and-mobility-in-dogs-and-cats", "cat-urinary-blockage-flutd", "end-of-life-care-for-pets", "how-to-measure-dog-for-raincoat", "kitten-vaccination-schedule-in-canada", "litter-box-problems-in-cats", "senior-dogs-and-cats", "separation-anxiety-in-dogs"]);
   });
   it("distinguishes pregnancy signs from diagnosis and adds care planning", () => {
     for (const slug of expansion.slice(0, 2)) {

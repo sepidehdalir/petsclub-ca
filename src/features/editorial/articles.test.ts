@@ -443,12 +443,17 @@ describe("cat planning publication scope", () => {
 describe("article publication dates", () => {
   const real = articles[0]!;
 
-  it("keeps 40 published guides and seven clinical drafts", () => {
-    expect(articles).toHaveLength(47);
+  it("keeps 40 published guides, seven clinical drafts and one buying-guide draft", () => {
+    expect(articles).toHaveLength(48);
     const published = articles.filter((a) => a.status === "published").map((a) => a.slug);
     expect([...published].sort()).toEqual(expectedPublishedSlugs().sort());
     expect(published).toHaveLength(40);
-    expect(articles.filter((a) => a.status === "in-review")).toHaveLength(7);
+    expect(articles.filter((a) => a.status === "in-review")).toHaveLength(8);
+    const raincoat = findArticle("how-to-measure-dog-for-raincoat")!;
+    expect(raincoat.status).toBe("in-review");
+    expect(raincoat.indexable).toBe(false);
+    expect(raincoat.publishedAt).toBeUndefined();
+    expect(raincoat.updatedAt).toBeUndefined();
   });
 
   it("preserves original dates and dates the October publications correctly", () => {
@@ -561,10 +566,11 @@ describe("article index policy", () => {
     ).toBe(true);
   });
 
-  it("carries no SEO-level hold, and indexes exactly the published forty", () => {
-    // Every article is still `indexable`, meaning none is held back for search
-    // reasons. What holds the other seven is `status` — the honest reason.
-    for (const article of articles) expect(article.indexable, article.slug).toBe(true);
+  it("preserves the existing SEO flags, holds the raincoat draft and indexes exactly the published forty", () => {
+    // The raincoat is explicitly held at both gates; every existing article retains its flag.
+    for (const article of articles) {
+      expect(article.indexable, article.slug).toBe(article.slug !== "how-to-measure-dog-for-raincoat");
+    }
     expect(indexableArticles().map((a) => a.slug).sort()).toEqual(expectedPublishedSlugs().sort());
     expect(indexableArticles()).toHaveLength(40);
     expect(publishedArticles()).toHaveLength(40);
@@ -594,9 +600,9 @@ describe("article index policy", () => {
     expect([...guides].sort()).toEqual(expectedPublishedSlugs().sort());
     expect(guides).toHaveLength(40);
 
-    // The seven unrelated clinical holds remain excluded.
+    // The seven unrelated clinical holds and the new buying-guide draft remain excluded.
     const held = articles.filter((a) => a.status === "in-review").map((a) => a.slug);
-    expect(held).toHaveLength(7);
+    expect(held).toHaveLength(8);
     for (const slug of held) expect(guides, `${slug} leaked into the sitemap`).not.toContain(slug);
 
     expect(all.some((u) => u.includes("?"))).toBe(false);
@@ -755,7 +761,7 @@ const ARTICLE_BODIES = articles.map((article) => ({
 
 describe("behaviour folklore across the article library", () => {
   it("scans every article body, not a sample", () => {
-    expect(ARTICLE_BODIES).toHaveLength(47);
+    expect(ARTICLE_BODIES).toHaveLength(48);
     for (const { slug, body } of ARTICLE_BODIES) {
       expect(body.length, `${slug} body is empty`).toBeGreaterThan(2000);
     }
@@ -1908,7 +1914,7 @@ describe("article robots policy", () => {
       expect(articleRobotsPolicy(article), article.slug).toBe(expected);
     }
     expect(articles.filter((a) => articleRobotsPolicy(a) === "index")).toHaveLength(40);
-    expect(articles.filter((a) => articleRobotsPolicy(a) === "private-noindex")).toHaveLength(7);
+    expect(articles.filter((a) => articleRobotsPolicy(a) === "private-noindex")).toHaveLength(8);
     // Nothing is in the middle state yet — that arrives with Journey Phase 2.
     expect(articles.filter((a) => articleRobotsPolicy(a) === "public-noindex")).toEqual([]);
   });
