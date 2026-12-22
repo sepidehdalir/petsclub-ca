@@ -3,7 +3,7 @@
 **Status: in review — offline draft; not published.**  
 Proposed slug: dog-daycare-trial-in-canada  
 Meta description: Prepare for a dog daycare assessment with a Canadian comparison worksheet, written fee checks, welfare questions and a first-visit debrief.  
-Hero illustration: [Trial-day decision worksheet](./daycare-trial.svg). Alt: Four-stage diagram showing a facility tour, individual assessment, agreed stop plan and written debrief. Original editorial illustration.  
+Hero illustration: [Trial-day decision worksheet](./daycare-trial.svg). Alt: Three-stage illustrated checklist showing a facility tour, trial with an agreed stop plan, and a debrief. Original editorial illustration.  
 Sources checked December 22, 2026. House editorial draft; no facility inspection, accreditation, medical or training credentials claimed.
 
 A daycare assessment is a chance to find out whether the arrangement suits your dog and household. It is not an exam your dog has to pass. A provider that recommends a different care arrangement can be giving you useful information.
