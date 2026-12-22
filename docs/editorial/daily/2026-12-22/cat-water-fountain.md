@@ -3,7 +3,7 @@
 **Status: in review — offline draft; not published.**  
 Proposed slug: choosing-a-cat-water-fountain-in-canada  
 Meta description: Compare cat fountain filter compatibility, pump cleaning, counter space and first-year costs with a Canadian shopping worksheet.  
-Hero illustration: [Fountain purchase worksheet](./fountain-cost.svg). Alt: Diagram of a generic fountain with removable filter and pump, alongside a first-year cost worksheet. Original editorial illustration, not a product photograph.  
+Hero illustration: [Fountain purchase worksheet](./fountain-cost.svg). Alt: Diagram of a generic fountain with removable filter and pump, alongside three purchase and maintenance reminders. Original editorial illustration, not a product photograph.  
 Sources checked December 22, 2026. House editorial draft; no product testing or veterinary review claimed.
 
 A fountain is a purchase you maintain, not just an attractive bowl. Start with the question that matters after the first week: can you easily refill, dismantle and clean the exact model, and can you buy its filters in Canada?
@@ -29,9 +29,9 @@ Sources: [Catit PIXI filter specifications](https://www.catit.com/products/drink
 
 ## Calculate the real first-year budget
 
-Use Canadian dollars and the price you can actually pay. A fountain may arrive with one starter filter; count only extras you need to purchase. A scheduled change every 30 days works out to roughly 12 filter uses in 365 days; every two weeks works out to about 26. A full set supplied with the fountain may reduce the number you need to buy. Replace earlier if the model's instructions require it.
+Use Canadian dollars and the price you can actually pay. A fountain may arrive with one starter filter; count only extras you need to purchase. For 365 days of continuous use, a change every 30 days requires 13 filter uses including the first; every 14 days requires 27, rounding up. A full set supplied with the fountain may reduce the number you need to buy. Replace earlier if the model's instructions require it.
 
-**Worked example (illustrative arithmetic, not a current retail quote):** a C$50 fountain with a starter filter and a C$12 three-filter pack, changed monthly, needs 11 additional filters under a 12-use planning assumption. Four packs cost C$48, for C$98 before shipping, tax or other parts. One spare remains. Another hypothetical C$90 fountain using a C$20 four-pack every two weeks needs 25 extra filters under a 26-use assumption: seven packs cost C$140, for C$230 total. Neither calculation is a claim about a named brand's price or lifespan.
+**Worked example (illustrative arithmetic, not a current retail quote):** a C$50 fountain with a starter filter and a C$12 three-filter pack, changed monthly, needs 12 additional filters under a 13-use planning assumption. Four packs cost C$48, for C$98 before shipping, tax or other parts. No spare remains under that assumption. Another hypothetical C$90 fountain using a C$20 four-pack every two weeks needs 26 extra filters under a 27-use assumption: seven packs cost C$140, for C$230 total. Two spare filters remain in the second example. Neither calculation is a claim about a named brand's price or lifespan.
 
 | Fill this in at checkout | Option A | Option B |
 | --- | --- | --- |
