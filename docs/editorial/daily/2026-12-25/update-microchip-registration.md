@@ -54,6 +54,6 @@ Consider reviewing these records whenever your phone, address or responsible con
 
 ## When your pet is already missing
 
-Use a time-sensitive missing-pet plan rather than waiting for a routine account update. Contact appropriate local animal services and check the relevant registry; the existing [Missing Pets in Canada guide](https://thepetclub.ca/guides/missing-pets-in-canada) is the site's intended search resource. This new worksheet is deliberately about preventive administration rather than duplicating that search guide. Confirm the existing internal link before publishing.
+Use a time-sensitive missing-pet plan rather than waiting for a routine account update. Contact appropriate local animal services and check the relevant registry; the existing [Missing Pets in Canada guide](https://thepetclub.ca/guides/when-a-pet-goes-missing-in-canada) is the site's intended search resource. This new worksheet is deliberately about preventive administration rather than duplicating that search guide. Confirm the existing internal link before publishing.
 
 **Editorial basis:** AAHA lookup guidance and official BC Pet Registry pages; original private worksheet, no diagnosis, medical instructions or legal claims. No registration or payment was performed. Before release, confirm the internal links and distinct search intent, consider adding a brief link from the existing missing-pets guide rather than publishing a redundant URL if editorial review finds overlap, and preserve all review requirements.
