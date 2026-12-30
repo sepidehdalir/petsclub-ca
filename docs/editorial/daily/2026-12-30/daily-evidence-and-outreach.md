@@ -1,0 +1,21 @@
+# December 30 — evidence and revenue notes (review only)
+
+GSC spreadsheet https://docs.google.com/spreadsheets/d/1ipsD0vgGjRNzpNJcX6VFPvwso0fDVz9Tphd1OJdSKoU/edit modified December 30 00:36 UTC. Dec 1–28: 36 clicks / 6634 impressions / 0.543% CTR / weighted rounded daily position 14.68. Nov 3–30: 27 / 6566 / 0.411% / 15.40. Dec 22–28: 7 / 1630 / 0.429% / 16.30; Dec 15–21: 8 / 1328 / 0.602% / 12.72. Query-page detail is partial: 675 impressions and one click of 1630/7. Dog ownership cost: 36 impressions, 0 clicks, position 6.40; licensing 52, 0, 17.17; scratching post 66, 0, 29.94; cat carrier 8, 0, 14.25. Do not count impressions as indexed URLs. Fresh API index data unavailable (GSC Wizard payment_required; Windsor connected to arvinify.com only). Historical spreadsheet inspection of /guides on Nov 1 found unknown to Google; not today's status. Google rollout Dec 2–18; comparable Nov 25–Dec 1 vs Dec 19–25: 8/2025/0.395%/15.91 vs 6/1455/0.412%/14.66; provisional, holiday confounding. https://status.search.google.com/incidents/AXrqxXXdtSjj3672ux7X ; https://developers.google.com/search/docs/ranking/core-updates.
+
+22 existing open PR titles inspected; registry checked. Rental topic rejected as duplicate. Travel guide exists; transit draft deliberately narrows to TTC/TransLink local logistics. No keyword volume estimates claimed. PR71 and PR76 changed-file intersection empty; exact-head CI both success, Browser QA 71 success / 76 failure. Both report mergeable false today. PR86 exact-head CI success. Vercel production domain read 404. No release.
+
+Metricool confirmed brand petsclub.ca connected to TikTok Dec 30. Dec 1–29 query returned 1,284 followers dated Dec 29; one video published Dec 9, "Micky and Moochie", 477 views, 78 likes, 1 comment, 0 shares. Account-period views reported 0, inconsistent with post lifetime views; report separately, wait for sync, no reach or downloads claimed. Do not publish as part of SEO task (BowlHours workflow owns TikTok). No verified conversions/revenue.
+
+## Unsent, personalized Tuft & Paw pitch
+
+To: partnerships@tuftandpaw.com (official https://www.tuftandpaw.com/en-ca/pages/partner-program). Subject: Canadian cat creator — original paid UGC concept
+
+Hi Tuft & Paw team, I run The Pet Club, a Canadian pet resource, and create content with our own cat and dog. Your approach to cat-friendly home design fits our editorial series on litter setups and practical living spaces. I'd like to propose a paid 20–30 second vertical video showing a real, tidy litter-area setup and the product's everyday features, filmed with our cat where appropriate. We can agree on a flat production fee, one revision, and separate usage rights for paid ads; affiliate participation can be discussed separately. No performance claims without real product experience. Would you be open to reviewing a short concept and your current creator requirements? — The Pet Club / Arvinify Technology Inc.
+
+## Unsent Kurgo pitch
+
+To: affiliate@kurgo.com (official https://www.kurgo.com/kurgo-affiliate-program). Subject: Canadian dog travel content — seat-cover fit and creator collaboration
+
+Hi Kurgo team, The Pet Club is preparing Canadian buyer education around dog travel and muddy-weather cleanup. We're interested in a paid short-form demonstration of measuring a rear bench, accessing belt openings and cleaning a cover, using an actual compatible vehicle and product. The cover would be presented as upholstery protection rather than a crash restraint. Could you confirm whether your affiliate programme supports Canadian publishers and Canadian customer orders, and whether you consider paid creator projects? We'd discuss production fees and usage rights separately. — The Pet Club / Arvinify Technology Inc.
+
+No sends, memberships, purchases, endorsements or contracts authorized by this draft. Verify sender and consent/legal basis and owner authorization before outreach. Disclose material connections prominently per https://competition-bureau.canada.ca/en/deceptive-marketing-practices/types-deceptive-marketing-practices/influencer-marketing-and-competition-act. Original vector images created for this project, no third-party assets; WebP and preview QA remain pending.
