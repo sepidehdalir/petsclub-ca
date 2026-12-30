@@ -4216,9 +4216,9 @@ describe("indexing", () => {
     expect(puppyRoutes.every((name) => stages.some((stage) => stage.slug === name))).toBe(true);
   });
 
-  it("keeps the current article library at 47 entries", () => {
-    // Includes the two pregnancy guides published October 25.
-    expect(articles.length).toBe(47);
+  it("keeps the current article library at 48 entries", () => {
+    // Includes the two pregnancy guides and the held raincoat buying guide.
+    expect(articles.length).toBe(48);
   });
 
   it("drives robots and sitemap from the same two stage fields", () => {

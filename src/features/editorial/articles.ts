@@ -308,6 +308,48 @@ export type Article = ArticleContent & ArticlePublication;
 
 export const articles: readonly Article[] = [
   {
+    "slug": "how-to-measure-dog-for-raincoat",
+    "section": "dogs",
+    "subcategory": "Buying guides",
+    "title": "How to Measure Your Dog for a Raincoat in Canada",
+    "deck": "Measure chest girth and back length, then compare two manufacturer sizing methods and check harness access before ordering.",
+    "metaDescription": "Measure your dog’s chest and back for a raincoat. See why Ruffwear and Hurtta size differently, how to check harness fit and what to ask about returns.",
+    "authorId": "pet-club-editorial",
+    "readingMinutes": 3,
+    "mediaId": "dogs-autumn-bridge",
+    "tags": [
+      "dogs",
+      "raincoats",
+      "buying-guides",
+      "fit"
+    ],
+    "indexable": false,
+    "status": "in-review",
+    "keyTakeaways": [
+      "Take both chest girth and back length and use the exact model’s measuring method.",
+      "Check harness clip access and natural movement before trying the coat outdoors.",
+      "Confirm return rules before an outdoor test."
+    ],
+    "relatedSlugs": [
+      "choosing-a-dog-harness-in-canada",
+      "choosing-dog-boots-in-canada",
+      "winter-dog-care-in-canada"
+    ],
+    "sources": [
+      {
+        "label": "Sun Shower Dog Raincoat: measurement and fit guide",
+        "publisher": "Ruffwear Canada",
+        "url": "https://ruffwear.ca/products/sun-shower-dog-raincoat"
+      },
+      {
+        "label": "Mudventure Coat ECO: sizing instructions",
+        "publisher": "Hurtta",
+        "url": "https://hurtta.com/en-ca/products/mudventure-coat-eco"
+      }
+    ],
+    "needsVerification": []
+  },
+  {
     slug: "dog-trainers-greater-vancouver",
     section: "dogs",
     subcategory: "Local directory",
