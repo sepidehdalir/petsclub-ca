@@ -61,3 +61,14 @@ html:has(.unleashed){scroll-padding-top:28px}html:has(.unleashed[data-motion="on
 .unleashed .belong-badge .badge-copy{font-size:11cqw;line-height:1.18}
 .unleashed .belong-badge .badge-copy svg{display:block;width:19cqw;height:19cqw;margin:6cqw auto 0;color:var(--orange)}
 .unleashed .play-caption{right:8%;max-width:80%;font-size:clamp(18px,2.2vw,24px);transform-origin:center;rotate:-4deg}
+
+/* BowlHours editorial CTA — kept outside the immersive hero and animation island. */
+.unleashed .bowlhours-promo{display:flex;align-items:center;justify-content:space-between;gap:clamp(22px,4vw,65px);padding:clamp(30px,4vw,60px) 4.5%;background:var(--cream);color:var(--ink);border-bottom:1px solid var(--line)}
+.unleashed .bowlhours-promo-copy{max-width:680px;min-width:0}
+.unleashed .bowlhours-promo-copy .eyebrow{color:var(--ink);margin-bottom:9px}
+.unleashed .bowlhours-promo h2{font-size:clamp(30px,4vw,57px);line-height:1.04;margin-bottom:12px;letter-spacing:-.05em}
+.unleashed .bowlhours-promo-copy>p:last-child{font-size:clamp(14px,1.25vw,17px);line-height:1.5}
+.unleashed .bowlhours-promo-action{display:flex;flex:0 0 240px;min-width:0;flex-direction:column;align-items:flex-start;gap:8px}
+.unleashed .bowlhours-promo-action .button{width:100%;min-width:0;max-width:100%;gap:18px}
+.unleashed .bowlhours-promo-action small{font-size:12px;line-height:1.4}
+@media(max-width:900px){.unleashed .bowlhours-promo{flex-direction:column;align-items:flex-start;padding:30px 5%;gap:20px}.unleashed .bowlhours-promo-action{flex:0 0 auto;width:100%}.unleashed .bowlhours-promo-action .button{width:100%;min-width:0}}
